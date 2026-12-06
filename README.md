@@ -89,7 +89,7 @@ Removed configs are moved to a backup, not deleted, so edits you made to them ar
 
 The installer installs all of these for the parts you pick.
 
-The network menu is [rofi-network-manager](https://github.com/P3rf/rofi-network-manager) by George Demesiotis (MIT, licence in `ronema/LICENSE`).
+The network menu is [rofi-network-manager](https://github.com/P3rf/rofi-network-manager) by George Demesiotis (MIT, licence in [.config/ronema/LICENSE](.config/ronema/LICENSE)).
 
 ## Keybindings
 
@@ -129,4 +129,5 @@ Some parts come from other projects and keep their own licences: the Kvantum "Fu
 (GPL-2.0), the Sunrise-Dark GTK theme (GPL-3.0), rofi-network-manager (MIT), the
 Catppuccin-based rofi themes (MIT), the Hyprland and hypridle example configs (BSD-3-Clause)
 and the Nyarch Linux wallpaper (GPL-3.0). [NOTICE.md](NOTICE.md) lists who made what, where it
-comes from and which file holds each licence.
+comes from and which file holds each licence. Third-party licence texts are collected in
+[LICENSES](LICENSES/README.md) and beside the bundled themes.
